@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Cool Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>🚀 Hello, Git!</h1>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Short HTML + CSS Starter</h2>
+        <p>
+          This is a tiny, clean starter you can upload to your Git repository.
+          Tweak the text, colors, and links to make it yours.
+        </p>
+        <a class="btn" href="#about">Learn more</a>
+      </section>
+
+      <section id="about" class="card">
+        <h3>About</h3>
+        <p>
+          Built with semantic HTML and a minimal CSS file. It’s responsive,
+          accessible, and super easy to extend.
+        </p>
+      </section>
+
+      <section id="contact" class="card">
+        <h3>Contact</h3>
+        <p>
+          Have questions? Open an issue in your repo or add a contact email/link here.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Your Name • MIT License</small>
+      </div>
+    </footer>
+
+    <script>
+      // Update year automatically
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
+
